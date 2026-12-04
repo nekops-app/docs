@@ -34,7 +34,6 @@
 | [@hello-pangea/dnd]        | 拖放       | Apache 2.0       |
 | [tweetnacl]                | 加密库     | Unlicense        |
 | [xterm]                    | 命令行终端 | MIT              |
-| [novnc]                    | 救援 VNC   | MPL 2.0          |
 | [prismjs]                  | 代码高亮   | MIT              |
 | [react-simple-code-editor] | 代码编辑器 | MIT              |
 
@@ -48,18 +47,15 @@
 [@hello-pangea/dnd]: https://dnd.hellopangea.com/
 [tweetnacl]: https://tweetnacl.js.org/
 [xterm]: https://xtermjs.org/
-[novnc]: https://novnc.com/
 [prismjs]: https://prismjs.com/
 [react-simple-code-editor]: https://react-simple-code-editor.github.io/react-simple-code-editor/
 
 以及其他一系列基础开发支持项目的帮助。
 
-另外还有两个为了项目服务的嵌入式可执行文件：
+另外还有为了项目服务的嵌入式可执行文件：
 
 | 项目            | 作用            | 开源许可 |
 | --------------- | --------------- | -------- |
 | [pipessh]       | 集成 SSH 客户端 | LGPL-3.0 |
-| [websockify-go] | TCP 协议转换    | LGPL-3.0 |
 
 [pipessh]: https://github.com/nekops-app/pipessh
-[websockify-go]: https://github.com/nekops-app/websockify-go

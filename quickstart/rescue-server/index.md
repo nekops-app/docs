@@ -40,16 +40,6 @@
 
 ![填写的紧急访问信息](rescue-emergency-access.png)
 
-Nekops 针对 VNC 的方案提供了内置的客户端支持[^not-ready]，您可以点击 VNC 方法，来打开内置的 VNC 客户端：
-
-![启动 VNC](launch-vnc.png)
-
-![启动的 VNC 客户端](rescue-vnc.png)
-
-右键服务器标签页，可以看到更多选项：
-
-![右键菜单](rescue-context-menu.png)
-
 ## 使用密码保护
 
 如果您打开服务器的数据目录，您会发现在上文中填写的这些信息全部是以明文形式存储的：
@@ -83,7 +73,3 @@ Nekops 针对 VNC 的方案提供了内置的客户端支持[^not-ready]，您�
 可以看到软件弹出解锁成功的提示，同时页面解锁，可以像之前那样查看服务器的救援信息了。
 
 ![解锁成功](page-rescue-unlocked.png)
-
-<!-- 脚注 -->
-
-[^not-ready]: 因为我的服务器提供商的 VNC 支持有点问题，暂时还没调过，可能不是非常可用，之后的版本会尝试修复它的。

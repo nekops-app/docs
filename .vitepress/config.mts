@@ -71,7 +71,6 @@ export default defineConfig({
         items: [
           { text: "主视窗", link: "/window/main/" },
           { text: "命令行", link: "/window/shell/" },
-          { text: "救援", link: "/window/rescue/" },
         ],
       },
       {
