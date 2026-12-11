@@ -31,10 +31,6 @@ export default defineConfig({
           },
         ],
       },
-      {
-        text: "社区",
-        link: "https://community.nekops.app",
-      },
     ],
 
     sidebar: [
@@ -61,7 +57,6 @@ export default defineConfig({
           { text: "设置详解", link: "/quickstart/settings/" },
           { text: "软件更新", link: "/quickstart/update/" },
           { text: "报告问题", link: "/quickstart/report-issues" },
-          { text: "加入社区", link: "/quickstart/join-the-community" },
         ],
       },
       {
@@ -165,6 +160,6 @@ export default defineConfig({
   },
 
   sitemap: {
-    hostname: "https://docs.nekops.app",
+    hostname: "https://nekops.candymade.net",
   },
 });
